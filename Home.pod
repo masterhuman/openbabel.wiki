@@ -1,2 +1,3 @@
 =head3 =head2 C<IB<>>>Welcome to the openbabel wiki! Data<:>_software-
-=mail.cloud2025@gmaiL<https://github.com/masterhuman/openbabel.wiki.git|mail.cloud2025@gmail.com>.com
+=mail.cloud2025@gmaiL<https://github.com/masterhuman/openbabel.wiki.git|mail.cloud2025@gmail.com privacy update
+
